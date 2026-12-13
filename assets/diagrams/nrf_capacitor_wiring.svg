@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Arial,Helvetica,sans-serif" font-size="15">
+<rect width="760" height="340" fill="#fff"/>
+<text x="380" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Radio decoupling: capacitors in PARALLEL, at the module pins</text>
+<rect x="30" y="80" width="170" height="200" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="2"/>
+<text x="115" y="170" text-anchor="middle" fill="#111">Regulated 3.3 V</text><text x="115" y="192" text-anchor="middle" fill="#111">supply</text>
+<rect x="560" y="80" width="170" height="200" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="2"/>
+<text x="645" y="170" text-anchor="middle" fill="#111">Radio module</text><text x="645" y="192" text-anchor="middle" fill="#111">(nRF24 / EBYTE)</text>
+<path d="M200 110H560" stroke="#d93025" stroke-width="4" fill="none"/>
+<path d="M200 250H560" stroke="#222" stroke-width="4" fill="none"/>
+<text x="210" y="100" fill="#d93025">3V3</text><text x="210" y="272" fill="#222">GND</text>
+<text x="550" y="100" text-anchor="end" fill="#d93025">VCC</text><text x="550" y="272" text-anchor="end" fill="#222">GND</text>
+<g stroke="#444" stroke-width="3" fill="none">
+<path d="M340 110V165M340 195V250"/><path d="M315 165H365M315 195H365" stroke-width="5"/>
+<path d="M480 110V165M480 195V250"/><path d="M455 165H505M455 195H505" stroke-width="5"/>
+</g>
+<g fill="#111"><circle cx="340" cy="110" r="6"/><circle cx="340" cy="250" r="6"/><circle cx="480" cy="110" r="6"/><circle cx="480" cy="250" r="6"/>
+<text x="340" y="305" text-anchor="middle">10-47 uF bulk</text><text x="340" y="325" text-anchor="middle" font-size="13">+ leg to 3V3</text>
+<text x="480" y="305" text-anchor="middle">104 = 100 nF ceramic</text><text x="480" y="325" text-anchor="middle" font-size="13">closest to module; no polarity</text></g>
+<text x="300" y="155" fill="#111" text-anchor="end">+</text>
+<text x="380" y="70" text-anchor="middle" font-size="13" fill="#444">ESP32 GND must join this same GND</text>
+</svg>
